@@ -11,7 +11,7 @@ I'm currently building a portfolio of professional desktop applications from the
 | Project | Status |
 |---------|--------|
 | 💰 Personal Finance Manager | 🟢 Complete |
-| 🔐 Password Manager | 🟢 In Progress |
+| 🔐 Password Manager | 🟢 Complete |
 | 💬 Chat Application | 🔵 Planned |
 | 💻 Mini Code Editor | 🔵 Planned |
 
